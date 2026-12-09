@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "refactor: small refactor, renamed one variable, 214 files, +8,412/-8,391; behavior unchanged, probably"
+ENTRY = "style: small refactor, deleted one trailing space; formatter then touched 214 files (+8,412/-8,391), behavior unchanged, allegedly"
 
 
 def main():
